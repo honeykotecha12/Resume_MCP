@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font: 14px system-ui, sans-serif; width: 310px; padding: 14px; }
+    h1 { font-size: 15px; margin: 0 0 8px; }
+    label { display: block; font-size: 12px; color: #444; margin-bottom: 3px; }
+    input { width: 100%; box-sizing: border-box; padding: 7px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 6px; }
+    button { width: 100%; padding: 9px; border: 0; border-radius: 6px; background: #138a07; color: #fff; font-size: 14px; cursor: pointer; }
+    button:disabled { background: #999; cursor: default; }
+    #msg { margin-top: 10px; line-height: 1.4; }
+    .err { color: #b00020; } .ok { color: #138a07; }
+    small { color: #666; }
+  </style>
+</head>
+<body>
+  <h1>Sign in with Overleaf</h1>
+  <label for="origin">Your connector address (saved once)</label>
+  <input id="origin" placeholder="https://resume.yourdomain.com" spellcheck="false">
+  <button id="connect">Connect</button>
+  <div id="msg"></div>
+  <p><small>Reads your Overleaf session only when you click Connect, and gives it only to the sign-in tab on the address above. The extension makes no network requests.</small></p>
+  <script src="popup.js"></script>
+</body>
+</html>

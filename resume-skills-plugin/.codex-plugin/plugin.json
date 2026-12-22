@@ -1,0 +1,23 @@
+{
+  "name": "resume-skills-plugin",
+  "version": "0.1.0",
+  "description": "Hiring-manager-grade resume skills: evidence intake, bullet writing, role research, architecture, tailoring, ATS optimization and recruiter-style review.",
+  "author": {
+    "name": "Honey Kotecha"
+  },
+  "keywords": ["resume", "cv", "ats", "job-search", "tailoring", "career", "hiring"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Resume Skills",
+    "shortDescription": "Build, tailor and review resumes like a hiring manager",
+    "longDescription": "Skills that teach Codex how a senior hiring manager thinks about resumes: draw out real achievements, write quantified bullets without inventing facts, tailor to a job description, keep the resume ATS-friendly, and review it as a recruiter would. Works standalone, and uses the Resume Builder MCP connector when configured.",
+    "developerName": "Honey Kotecha",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "Use $resume-strategist to review and improve my resume.",
+      "Use $resume-tailoring to tailor my resume to this job description.",
+      "Use $achievement-bullet-writing to rewrite these bullets."
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+.venv
+tools
+tests
+*.log
+*.pdf
+.git
+Latex resume example.txt

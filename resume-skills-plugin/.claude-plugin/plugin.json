@@ -1,0 +1,18 @@
+{
+  "name": "resume-skills-plugin",
+  "displayName": "Resume Skills Plugin",
+  "version": "0.1.0",
+  "description": "Hiring-manager-grade resume skills: turn plain-language experience into strong, quantified, technically sound bullets; design the resume around the person's actual evidence; decode any job role in the market; tailor to a job description; keep it ATS friendly and keyword competitive; and review it the way a recruiter would.",
+  "author": {
+    "name": "Honey Kotecha"
+  },
+  "keywords": [
+    "resume",
+    "cv",
+    "ats",
+    "job-search",
+    "tailoring",
+    "career",
+    "hiring"
+  ]
+}

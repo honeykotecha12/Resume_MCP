@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Resume Connector - Sign in with Overleaf",
+  "version": "1.0.0",
+  "description": "One click: sends your Overleaf session to YOUR Resume Connector sign-in page. Runs only when you click it.",
+  "permissions": ["cookies", "activeTab", "scripting", "storage"],
+  "host_permissions": ["https://www.overleaf.com/*", "https://overleaf.com/*"],
+  "action": { "default_popup": "popup.html", "default_title": "Resume Connector" }
+}

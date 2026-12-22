@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: resume-mcp
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: APP_SECRET
+        generateValue: true
+      - key: PUBLIC_BASE_URL
+        sync: false   # e.g. https://resume.yourdomain.com (no trailing slash)
+      - key: ALLOWED_EMAILS
+        sync: false   # optional: comma-separated Overleaf account emails allowed to sign in (recommended)

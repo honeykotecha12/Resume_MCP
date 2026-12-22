@@ -1,0 +1,13 @@
+{
+  "name": "resume-tools",
+  "owner": {
+    "name": "Honey Kotecha"
+  },
+  "plugins": [
+    {
+      "name": "resume-skills-plugin",
+      "source": "./resume-skills-plugin",
+      "description": "Hiring-manager-grade resume skills: evidence intake, bullets, tailoring, ATS and review."
+    }
+  ]
+}
