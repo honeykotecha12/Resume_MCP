@@ -173,6 +173,21 @@ The app and the VS Code/Cursor extension share the same config and skills folder
 4. Connector: open **Settings -> MCP servers -> Add**, set the URL to `https://resume.yourdomain.com/mcp`
    (or edit `~/.codex/config.toml` as in B1) and sign in.
 
+## C. ChatGPT (Custom GPT or Project)
+
+ChatGPT has no `SKILL.md` plugin format, so use the prebuilt bundle in `chatgpt/`:
+`instructions.md` (5k chars, fits the 8000 limit) and `knowledge/` (one file per skill, references included).
+Rebuild after editing skills: `python scripts/build_chatgpt_bundle.py`.
+
+1. ChatGPT -> **Explore GPTs -> Create** -> **Configure** tab (or **Projects -> New project -> Instructions**).
+2. Name: *Resume Strategist*. Paste `chatgpt/instructions.md` into **Instructions**.
+3. **Knowledge:** upload all 8 files from `chatgpt/knowledge/`.
+4. Turn off anything you don't need; keep Web Search on if you want live job-posting research.
+5. Optional tools: in a Project or chat, enable the Resume Builder connector
+   (Settings -> Connectors -> Advanced -> Developer mode -> Create, URL `https://<your-domain>/mcp`, OAuth).
+   Custom GPT "Actions" need an OpenAPI schema instead of MCP, so use the connector in a normal chat or Project.
+6. Test: "Here's my resume, review it for a senior data analyst role."
+
 ---
 
 ## Works with the Resume Builder connector

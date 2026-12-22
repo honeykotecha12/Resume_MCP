@@ -42,6 +42,8 @@ New projects: `build_resume` returns an official "Open in Overleaf" link that cr
 Existing projects use Overleaf's website endpoints with your session (unofficial; may break if Overleaf changes
 its site; **not yet verified against a live account** - see "First real test").
 
+Full step-by-step deployment and connection guide: see [DEPLOY.md](DEPLOY.md). Short version:
+
 ## Deploy on Render (free) with your domain
 
 1. Push this folder to a GitHub repo.
